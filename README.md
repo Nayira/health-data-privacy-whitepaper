@@ -33,3 +33,26 @@ This work reflects the Jesuit value of magis by striving for greater impact thro
 ## Disclaimer
 
 This publication is educational and does not constitute a formal security audit, clinical validation, or regulatory compliance assessment.
+
+
+## Technical Documentation
+
+### Developer Guide: Health Data Export and Provider Consent
+
+This technical guide provides practical implementation recommendations for developers working on open-source healthcare applications.
+
+It extends my senior capstone contributions by providing reusable technical guidance for future developers.
+
+**Topics covered:**
+
+- Health data export implementation
+- API design and authorization
+- Third-party provider permissions
+- Provider disconnection and data deletion
+- Error handling and security considerations
+- Recommended acceptance tests
+- Responsible management of sensitive health information
+
+[Read the Technical Developer Guide (PDF)](./Healthcare%20Developer%20Guide.pdf)
+
+This documentation is intended to support future contributors, improve software maintainability, and encourage responsible healthcare application development.
