@@ -56,3 +56,25 @@ It extends my senior capstone contributions by providing reusable technical guid
 [Read the Technical Developer Guide (PDF)](./Healthcare%20Developer%20Guide.pdf)
 
 This documentation is intended to support future contributors, improve software maintainability, and encourage responsible healthcare application development.
+
+
+## Capstone Case Study
+
+### From Feature Delivery to User Control
+
+This case study examines my individual contributions to a healthcare application during my senior capstone project at Saint Louis University.
+
+The study analyzes the challenges addressed, implementation decisions, verified development contributions, potential user benefits, and opportunities for future improvement.
+
+**Key areas examined:**
+
+- User data export and privacy controls
+- Connected-health integration architecture
+- Provider disconnection and data deletion
+- Authentication and profile error handling
+- User autonomy and software maintainability
+- Lessons learned and recommendations for future contributors
+
+[Read the Healthcare Capstone Case Study (PDF)](./Healthcare%20Capstone%20Case%20Study.pdf)
+
+This case study extends my capstone experience by documenting practical lessons that may benefit future contributors and the broader open-source healthcare development community.
